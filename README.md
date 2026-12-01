@@ -1,4 +1,7 @@
 # Wikipedia Scraper & Visualizer
+![Demo](./assets/demo.png)
+
+[Used for Case 2 in my "Exploring Wikipedia Using Graph Theory" Presentation](./assets/Exploring%20Wikipedia%20Using%20Graph%20Theory.pdf)
 
 ## Overview
 
